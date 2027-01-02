@@ -4,8 +4,8 @@ go 1.27.0
 
 require (
 	github.com/go-rio/migrate v0.14.0
-	github.com/go-rio/rio v0.21.0
-	github.com/go-rio/sqlite v0.7.0
+	github.com/go-rio/rio v0.22.0
+	github.com/go-rio/sqlite v0.7.1
 	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/gofiber/contrib/v3/websocket v1.3.5
 	github.com/gofiber/fiber/v3 v3.8.0
