@@ -20,10 +20,10 @@ github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6
 github.com/fxamacker/cbor/v2 v2.10.0/go.mod h1:uSwlToFuT9BZAKRxxVm3qQC8DR4tlWl7D6pf20iRYH4=
 github.com/go-rio/migrate v0.14.0 h1:X6sOLL3SPiSj62B+n1XxsMRmrw1bROdP4gowMUTqoIk=
 github.com/go-rio/migrate v0.14.0/go.mod h1:adFIRpwsmeKbOYWDPFOt9IXuzUEs77DQnMX+Cjv4BNs=
-github.com/go-rio/rio v0.21.0 h1:RtNr36Qq4/HEsVwhqXngn6Nb0xZYPNwcj2R+UDLYJYo=
-github.com/go-rio/rio v0.21.0/go.mod h1:kzvXpbPi2Hoe0Pk24Z/dSv+BJzUxHWt+Fc5olwiu5+g=
-github.com/go-rio/sqlite v0.7.0 h1:hX2lUdrfgJQdj1V2EImRNVqa3R9cTmEC2XIl4QjtGVQ=
-github.com/go-rio/sqlite v0.7.0/go.mod h1:J+xTxQSbxBHNIU4k3f6qPnmgp7dzVLbUZ+oGuSqM4mk=
+github.com/go-rio/rio v0.22.0 h1:CpRtxi4gHrzRM1TLgLh0VxkTYSsiESNfbz6QPB1cW1k=
+github.com/go-rio/rio v0.22.0/go.mod h1:kzvXpbPi2Hoe0Pk24Z/dSv+BJzUxHWt+Fc5olwiu5+g=
+github.com/go-rio/sqlite v0.7.1 h1:KoR4FNOBZhzOS5IuemgRL+F474ygYHfHsAdH5IjTOqc=
+github.com/go-rio/sqlite v0.7.1/go.mod h1:wHZjr/2Jud+kCC5RnMyOkmkCHmKlWNrULtZAltQhW4k=
 github.com/go-viper/mapstructure/v2 v2.6.0 h1:UMNJPL8AWYJALWOsrdHf90VZIHi0WB1ICFrIlbUrtWs=
 github.com/go-viper/mapstructure/v2 v2.6.0/go.mod h1:oJDH3BJKyqBA2TXFhDsKDGDTlndYOZ6rGS0BRZIxGhM=
 github.com/gofiber/contrib/v3/websocket v1.3.5 h1:SjkXRmmUz3nTEnS2oZXtbdiQK1JnUWRrihSb6BU0CxU=
